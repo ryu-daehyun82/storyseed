@@ -1,0 +1,25 @@
+{
+  "_doc": "연령 참조 범위. 출처(source) 없는 값은 넣지 않는다. 밴드는 register 가 같은 샘플에만 적용된다(읽기 발화 기준을 자발화에 대지 않는다). mlu_w 밴드: AI Hub 540 VL_kor_free_01, 아동이 쓴 문장을 읽은 발화(read_aloud_written), 화자 전 발화 사용, 화자 단위 p10, 화자 20명 이상 구간만, 2026-10-06. 6-7세(n=16)는 표본 부족으로 밴드 없음. 어휘 다양성(mattr/ttr/ndw)은 이 말뭉치에서 연령 분리력이 없어(rho<=0.21) 밴드 없음. 연령-mlu_w 상관은 rho≈0.39(중약)라 밴드는 잠정값이며 경계(95/96개월)에서 불연속이 있다. 자발화(spontaneous) 밴드는 아직 없음.",
+  "bands": {
+    "mlu_w": [
+      {
+        "age_min_months": 96,
+        "age_max_months": 119,
+        "low": 3.235,
+        "n": 50,
+        "source": "AI Hub 540 VL_kor_free_01 (아동이 쓴 문장을 읽은 발화, 학령기 6-12세, 화자 단위 p10)",
+        "register": "read_aloud_written",
+        "measured": "2026-10-06"
+      },
+      {
+        "age_min_months": 120,
+        "age_max_months": 155,
+        "low": 5.025,
+        "n": 43,
+        "source": "AI Hub 540 VL_kor_free_01 (아동이 쓴 문장을 읽은 발화, 학령기 6-12세, 화자 단위 p10)",
+        "register": "read_aloud_written",
+        "measured": "2026-10-06"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# OS
+.DS_Store
+
+# Database
+# *.db 만으로는 SQLite 의 WAL·공유메모리 파일이 안 걸러진다.
+# 이 둘은 바이너리인 데다 책을 만들 때마다 바뀌어 커밋 노이즈가 된다.
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Environment
+.env
+
+# Data
+.data/
+data/
+
+# Node
+node_modules/
+dist/
+
+# 수동 백업본 (편집 전 타임스탬프 사본) — 커밋 대상 아님
+*.bak
+*.bak-*
+*.bak.*
+
+# 로그
+logs/
+*.log

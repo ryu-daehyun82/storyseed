@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lang-core"
+version = "0.1.0"
+description = "언어분석 공용 코어 — 아동 발화·학생 답안에서 언어 특성 이벤트를 뽑아 축별 프로필로 누적한다(stdlib 전용, 진단하지 않는다)"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["lang_core*"]
+
+[tool.setuptools.package-data]
+lang_core = ["reference/*.json"]
